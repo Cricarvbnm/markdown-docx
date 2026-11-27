@@ -1,0 +1,14 @@
+# Generated output and local caches
+/.cache/
+/build/
+/local/
+/reference.docx
+/result
+/result-*
+__pycache__/
+*.py[cod]
+
+# Office editor lock files
+~$*
+.~lock.*#
+

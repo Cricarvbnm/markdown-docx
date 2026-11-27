@@ -1,0 +1,17 @@
+from: markdown
+to: docx
+resource-path:
+  - ${.}/..
+reference-doc: ${.}/../reference.docx
+number-sections: true
+# highlight-style: null
+metadata:
+  lang: zh-Hans
+  figureTitle: 图
+  tableTitle: 表
+  figPrefix: 图
+  tblPrefix: 表
+  linkReferences: true
+  nameInLink: true
+filters:
+  - pandoc-crossref
